@@ -1,2 +1,3 @@
 In order to use this bot, you have to register an account on [CryptoCompare](https://min-api.cryptocompare.com). After creating your account, you will be able to retrieve an API-Key. Bear in mind that a free account is limited to 200k Requests for a lifespan.
+
 After retrieving your key, you only need to create a `.env` file in your root directory of your harmony bot. For further information on how to setup your `.env` file, have a look at the .env template!
